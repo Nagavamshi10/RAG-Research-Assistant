@@ -545,7 +545,7 @@ This project is licensed under the MIT License. See LICENSE file for details.
 
 For questions, issues, or contributions:
 
-1. Check the [Issues](https://github.com/your-repo/issues) page
+1. Check the [Issues](https://github.com/Nagavamshi10/RAG-Research-Assistant/issues) page
 2. Create a new issue with detailed description
 3. Include system information and error messages
 4. Provide minimal reproduction steps
