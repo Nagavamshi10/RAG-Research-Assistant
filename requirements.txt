@@ -1,0 +1,26 @@
+# Core dependencies (tested working versions)
+langchain==0.3.27
+langchain-community==0.3.16
+langchain-core==0.3.75
+langchain-text-splitters==0.3.10
+langchain-huggingface==0.3.1
+langchain-groq==0.3.7
+langchain-google-genai==2.0.5
+
+# Vector database
+chromadb==1.0.20
+
+# Machine Learning
+torch==2.8.0
+sentence-transformers==5.1.0
+transformers==4.55.4
+
+# Utilities
+python-dotenv==1.0.0
+numpy>=1.24.3
+tqdm>=4.66.1
+
+# Optional: For better text processing
+pypdf==3.17.4
+docx2txt==0.8
+
